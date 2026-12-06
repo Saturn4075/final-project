@@ -1,0 +1,7 @@
+metric_or_class,precision,recall,f1-score,support
+0,0.95,0.83,0.89,282686.0
+1,0.2,0.49,0.29,24825.0
+accuracy,,,0.8,307511.0
+macro avg,0.58,0.66,0.59,307511.0
+weighted avg,0.89,0.8,0.84,307511.0
+ROC-AUC Score,,,0.7501,
