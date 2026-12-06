@@ -1,2 +1,4 @@
 # final-project
-DS/ML project for class
+The used dataset here is originally from Kaggle's "[Home Credit Default Risk](https://www.kaggle.com/c/home-credit-default-risk)" competition in 2018, which was exported to [HuggingFace](https://huggingface.co/datasets/Rohanerk/home-credit-default-risk). According to Kaggle, this dataset is real-sourced data from [Home Credit](https://www.homecredit.net/), an international consumer financial provider that operates in Europe and Asia, the head company located in Netherlands and the IT group founded in Czech Republic. <br> <br> We've chosen this dataset because this is related to our project part 1 Bank Marketing, and the dataset had extensive descriptions on what each columns stand for, making it easy to analyze.
+<br> <br>
+The model used here is a trained model for the competition too, and it hand-picks the necessary columns rather than using all columns. This is going to be more helpful in our dataset because it shrinks the potential loading time.
